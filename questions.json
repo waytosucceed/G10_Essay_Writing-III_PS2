@@ -1,0 +1,41 @@
+{
+  "heading": "G10Essay Writing Part III (Writing)",
+  "topics": [
+    {
+      "heading": "Essay Writing Part III(Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence using the word “Antediluvian,” which means – Extremely old, outdated, or belonging to a time long past; literally “before the Flood” (biblical).",
+          "text_area": "",
+          "answer": ["Her antediluvian typewriter clattered noisily as she typed away."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence using the word “Canticle,” which means – A hymn or song of praise, often with a biblical or liturgical origin.",
+          "text_area": "",
+          "answer": ["The monks’ canticle reverberated through the cloister."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence using the word “Conjoined,” which means – Joined together, united, or linked in close association.",
+          "text_area": "",
+          "answer": ["The two ancient oak trees stood conjoined at the roots."]
+        },
+        
+        {
+          "questionNo": 4,
+          "type": "long",
+          "question": "Write a descriptive essay (two body paragraphs) on the following prompt:<br><i><u>Describe a local school on a Sunday.</u></i>",
+          "text_area": "",
+          "answer": [""]
+        }
+
+
+      ]
+    }
+  ]
+}
